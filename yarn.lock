@@ -169,10 +169,10 @@
     picomatch "^2.3.1"
     tslib "^2.5.0"
 
-"@honeybadger-io/vue@^6.2.24":
-  version "6.2.24"
-  resolved "https://registry.yarnpkg.com/@honeybadger-io/vue/-/vue-6.2.24.tgz#4a5c7f005a0b45ac9caa0d1f8690bb6c68ccdae1"
-  integrity sha512-6F5OXnKPFRPYVtHxEdlviPw8ma29ZF72WP9LxjgVu+FmoXxT2C+cl1vc7gzPlYnIU+u1JDXfGq9tbWLOQfiuAA==
+"@honeybadger-io/vue@^6.2.28":
+  version "6.2.28"
+  resolved "https://registry.yarnpkg.com/@honeybadger-io/vue/-/vue-6.2.28.tgz#cea484db9ade6d68b3977bc36cdfe23869cc48a8"
+  integrity sha512-xhgXzq892tSdN3LOHI3GPmvL1lX5UabrFHGn1l5diEL+LxXn0IHtnyCa09dZ372Qr3x4Ej4/YU2zVbm5tC+hgg==
 
 "@humanfs/core@^0.19.2":
   version "0.19.2"
