@@ -14,7 +14,7 @@
   },
   "dependencies": {
     "@honeybadger-io/js": "^6.17.4",
-    "@honeybadger-io/vue": "^6.2.24",
+    "@honeybadger-io/vue": "^6.2.28",
     "lux-design-system": "^7.15.2",
     "vue": "^3.5.45"
   },
